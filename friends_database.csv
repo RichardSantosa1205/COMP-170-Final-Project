@@ -1,1 +1,1 @@
-first_name	last_name	birthday	email_address	nickname	street_address	city	state	zip	phoneGrace	Hopper	12/9	grace.hopper@example.com	Gigi	503 S Wells St.	Chicago	IL	60607	312-555-0101
+first_name,last_name,birthday,email_address,nickname,street_address,city,state,zip,phone

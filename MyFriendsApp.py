@@ -156,8 +156,8 @@ while True:
             friends_object.append(newFriend)
 
             print("\nSuccessfully added " + newFriend.get_first_name() + " " + newFriend.get_last_name() + " to the system!")
-            print(newFriend.get_array_data())
-
+            # print(newFriend.get_array_data()) - used for testing
+        
         elif selection1Response == "1.2":
             fileName = input("\nEnter CSV File Name: ")
 
